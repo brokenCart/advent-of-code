@@ -23,8 +23,6 @@ func main() {
 		codeMap[byte(code)] += 1
 	}
 
-	fmt.Println(codeMap)
-
 	for i := 0; i < len(program); {
 		if count := codeMap[waypointSequence[currentWaypointIndex]]; count > 0 {
 			for range count {
